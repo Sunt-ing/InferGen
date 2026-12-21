@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.16,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "infergen-rt"
+version = "0.1.0"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+
+[tool.maturin]
+module-name = "_native_rt"
+features = ["extension-module"]

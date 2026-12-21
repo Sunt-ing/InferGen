@@ -1,0 +1,19 @@
+[package]
+name = "infergen_rt"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Ting Sun <suntcrick@gmail.com>"]
+repository = "https://github.com/Sunt-ing/InferGen"
+description = "Zero-allocation Rust host scheduler, packed pinned H2D slab, and heterogeneous prefix snapshot pool for InferGen NativeBatchEngine"
+
+[lib]
+name = "_native_rt"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+extension-module = ["dep:pyo3", "pyo3/extension-module"]
+
+[dependencies]
+pyo3 = { version = "0.22.6", optional = true }

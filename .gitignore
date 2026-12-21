@@ -1,0 +1,34 @@
+# Python bytecode & packaging
+__pycache__/
+*.pyc
+*.egg-info/
+/build/
+/target/
+rust/*/target/
+infergen/runtime/_native_rt*.so
+Cargo.lock
+
+# Model weights, exported archives, local virtualenvs & external references
+*.pt
+*.pt2
+*.bin
+*.safetensors
+.venv*/
+.pylibs/
+/models/
+/references/
+
+# Local scratch & downloaded datasets
+.scratch/
+.eval-data/
+
+# Test run outputs & generated fixtures (keep tests/hf-matrix.json tracked)
+tests/emitted/
+tests/mutation_entries/
+tests/data/
+tests/.regression.lock
+tests/.branch-ledger.jsonl
+tests/*.json
+!tests/hf-matrix.json
+tests/*.jsonl
+tests/**/*.log

@@ -1,0 +1,3 @@
+[workspace]
+members = ["rust/infergen_rt"]
+resolver = "2"
