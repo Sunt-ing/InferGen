@@ -1,0 +1,81 @@
+{
+  "model": "LFM2-2.6B",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "rounds": 3,
+  "threads": 8,
+  "native": {
+    "runs": [
+      {
+        "model": "LFM2-2.6B",
+        "target": "native",
+        "run": 0,
+        "ok": true,
+        "total_s": 5.227,
+        "mode": "derived"
+      },
+      {
+        "model": "LFM2-2.6B",
+        "target": "native",
+        "run": 1,
+        "ok": true,
+        "total_s": 4.709,
+        "mode": "derived"
+      },
+      {
+        "model": "LFM2-2.6B",
+        "target": "native",
+        "run": 2,
+        "ok": true,
+        "total_s": 4.9,
+        "mode": "derived"
+      }
+    ],
+    "median_total_s": 4.9,
+    "mode": "derived"
+  },
+  "vllm": {
+    "runs": [
+      {
+        "model": "LFM2-2.6B",
+        "target": "vllm",
+        "run": 0,
+        "ok": true,
+        "total_s": 7.868,
+        "cap_s": 0.0,
+        "plan_s": 4.665,
+        "lower_s": 4.665,
+        "emit_s": 3.203,
+        "render_validate_s": 2.844
+      },
+      {
+        "model": "LFM2-2.6B",
+        "target": "vllm",
+        "run": 1,
+        "ok": true,
+        "total_s": 7.15,
+        "cap_s": 0.0,
+        "plan_s": 4.312,
+        "lower_s": 4.312,
+        "emit_s": 2.838,
+        "render_validate_s": 2.517
+      },
+      {
+        "model": "LFM2-2.6B",
+        "target": "vllm",
+        "run": 2,
+        "ok": true,
+        "total_s": 7.766,
+        "cap_s": 0.0,
+        "plan_s": 4.739,
+        "lower_s": 4.739,
+        "emit_s": 3.028,
+        "render_validate_s": 2.662
+      }
+    ],
+    "median_total_s": 7.766,
+    "median_lower_s": 4.665,
+    "median_emit_s": 3.028,
+    "median_cap_s": 0.0,
+    "median_plan_s": 4.665
+  }
+}

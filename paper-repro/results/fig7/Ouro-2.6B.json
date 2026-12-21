@@ -1,0 +1,115 @@
+{
+  "model_label": "Ouro-2.6B",
+  "ckpt": "ByteDance/Ouro-2.6B",
+  "num_hidden_layers": 48,
+  "total_ut_steps": 4,
+  "unrolled_attention_sites": 192,
+  "transformers5_shims_required": [
+    "cfg.pad_token_id=None",
+    "ROPE_INIT_FUNCTIONS['default']",
+    "create_causal_mask(input_embeds->inputs_embeds, drop cache_position)"
+  ],
+  "direct_vllm_emit": {
+    "ok": false,
+    "emit_s": 1.084,
+    "error": "AttributeError: 'BaseModelOutputWithPast' object has no attribute 'ndim'"
+  },
+  "systems": {
+    "recompute_torch_compile": {
+      "sharegpt": {
+        "median_tok_s": 26.79
+      },
+      "humaneval": {
+        "median_tok_s": 26.79
+      },
+      "govreport": {
+        "median_tok_s": 0.23
+      }
+    },
+    "handwritten_authors": {
+      "sharegpt": {
+        "median_tok_s": 18.5,
+        "round_tok_s": [
+          18.5
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 18.38,
+        "round_tok_s": [
+          18.38
+        ]
+      },
+      "govreport": {
+        "median_tok_s": 11.48,
+        "round_tok_s": [
+          11.48
+        ]
+      }
+    },
+    "infergen_native": {
+      "error": "OutOfMemoryError: CUDA out of memory (30.67 GiB / 31.36 GiB allocated by PyTorch)"
+    },
+    "infergen_vllm": {
+      "sharegpt": {
+        "num_prompts": 256,
+        "max_out": 512,
+        "median_tok_s": 445.23,
+        "round_tok_s": [
+          447.67,
+          445.23,
+          444.75
+        ],
+        "round_wall_s": [
+          243.17,
+          243.425,
+          243.688
+        ],
+        "round_out_tokens": [
+          108861,
+          108381,
+          108381
+        ]
+      },
+      "humaneval": {
+        "num_prompts": 164,
+        "max_out": 256,
+        "median_tok_s": 1150.36,
+        "round_tok_s": [
+          1145.72,
+          1151.54,
+          1150.36
+        ],
+        "round_wall_s": [
+          27.717,
+          27.675,
+          27.703
+        ],
+        "round_out_tokens": [
+          31756,
+          31869,
+          31869
+        ]
+      },
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 16.48,
+        "round_tok_s": [
+          16.48
+        ],
+        "round_wall_s": [
+          921.9
+        ],
+        "round_out_tokens": [
+          15193
+        ],
+        "note": "1 full round (64/64 prompts); stopped before round 2 due to single-run time limit"
+      },
+      "_attention_sites": 192,
+      "_used_clean_ouro_patch": true,
+      "_max_model_len": 12288,
+      "_kv_cache_tokens": 14592,
+      "_kv_cache_gib": 21.38
+    }
+  }
+}

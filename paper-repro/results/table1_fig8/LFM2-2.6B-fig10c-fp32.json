@@ -1,0 +1,29 @@
+{
+  "512": {
+    "bounded_mib": 0.516,
+    "unbounded_mib": 16.062,
+    "auto_total_mib": 16.578,
+    "full_bounded_mib": 0.0,
+    "full_total_mib": 0.0,
+    "ratio": 0.0,
+    "conv_ratio": 0.0
+  },
+  "2048": {
+    "bounded_mib": 0.516,
+    "unbounded_mib": 64.062,
+    "auto_total_mib": 64.578,
+    "full_bounded_mib": 0.0,
+    "full_total_mib": 0.0,
+    "ratio": 0.0,
+    "conv_ratio": 0.0
+  },
+  "8192": {
+    "bounded_mib": 0.516,
+    "unbounded_mib": 256.062,
+    "auto_total_mib": 256.578,
+    "full_bounded_mib": 0.0,
+    "full_total_mib": 0.0,
+    "ratio": 0.0,
+    "conv_ratio": 0.0
+  }
+}

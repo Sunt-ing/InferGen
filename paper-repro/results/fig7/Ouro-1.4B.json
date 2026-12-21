@@ -1,0 +1,160 @@
+{
+  "model_label": "Ouro-1.4B",
+  "ckpt": "ByteDance/Ouro-1.4B",
+  "num_hidden_layers": 24,
+  "total_ut_steps": 4,
+  "unrolled_attention_sites": 96,
+  "transformers5_shims_required": [
+    "cfg.pad_token_id=None",
+    "ROPE_INIT_FUNCTIONS['default']",
+    "create_causal_mask(input_embeds->inputs_embeds, drop cache_position)"
+  ],
+  "direct_vllm_emit": {
+    "ok": false,
+    "emit_s": 0.872,
+    "error": "AttributeError: 'BaseModelOutputWithPast' object has no attribute 'ndim'"
+  },
+  "systems": {
+    "recompute_torch_compile": {
+      "sharegpt": {
+        "median_tok_s": 57.81,
+        "round_tok_s": [
+          57.84,
+          57.77
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 48.41,
+        "round_tok_s": [
+          48.41,
+          48.41
+        ]
+      },
+      "govreport": {
+        "median_tok_s": 0.49,
+        "round_tok_s": [
+          0.49
+        ]
+      }
+    },
+    "handwritten_authors": {
+      "sharegpt": {
+        "median_tok_s": 34.95,
+        "round_tok_s": [
+          34.95
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 34.92,
+        "round_tok_s": [
+          34.92
+        ]
+      },
+      "govreport": {
+        "median_tok_s": 25.25,
+        "round_tok_s": [
+          25.25
+        ]
+      }
+    },
+    "infergen_native": {
+      "_config": {
+        "use_cudagraph": true,
+        "max_slots": 9,
+        "use_paged": true,
+        "max_seq_len": 16384
+      },
+      "sharegpt": {
+        "median_tok_s": 530.83,
+        "round_tok_s": [
+          528.54,
+          533.12
+        ],
+        "round_wall_s": [
+          215.186,
+          213.335
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 633.94,
+        "round_tok_s": [
+          633.87,
+          634.01
+        ],
+        "round_wall_s": [
+          56.681,
+          56.668
+        ]
+      },
+      "govreport": {
+        "error": "OutOfMemoryError: CUDA out of memory (30.50 GiB / 31.36 GiB allocated by PyTorch)"
+      }
+    },
+    "infergen_vllm": {
+      "sharegpt": {
+        "num_prompts": 256,
+        "max_out": 512,
+        "median_tok_s": 1377.92,
+        "round_tok_s": [
+          1384.66,
+          1377.92,
+          1377.35
+        ],
+        "round_wall_s": [
+          80.664,
+          81.0582,
+          81.1558
+        ],
+        "round_out_tokens": [
+          111692,
+          111692,
+          111780
+        ]
+      },
+      "humaneval": {
+        "num_prompts": 164,
+        "max_out": 256,
+        "median_tok_s": 2972.16,
+        "round_tok_s": [
+          2972.16,
+          2983.49,
+          2969.01
+        ],
+        "round_wall_s": [
+          11.9492,
+          11.9699,
+          11.9619
+        ],
+        "round_out_tokens": [
+          35515,
+          35712,
+          35515
+        ]
+      },
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 47.92,
+        "round_tok_s": [
+          47.92,
+          47.92,
+          47.92
+        ],
+        "round_wall_s": [
+          318.001,
+          318.0194,
+          317.9709
+        ],
+        "round_out_tokens": [
+          15238,
+          15238,
+          15238
+        ]
+      },
+      "_emit_s": 5.573,
+      "_attention_sites": 96,
+      "_used_clean_ouro_patch": true,
+      "_max_model_len": 16384
+    }
+  }
+}

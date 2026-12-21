@@ -1,0 +1,81 @@
+{
+  "model": "NanoGPT41",
+  "ckpt": null,
+  "rounds": 3,
+  "threads": 8,
+  "native": {
+    "runs": [
+      {
+        "model": "NanoGPT41",
+        "target": "native",
+        "run": 0,
+        "ok": true,
+        "total_s": 3.702,
+        "mode": "derived"
+      },
+      {
+        "model": "NanoGPT41",
+        "target": "native",
+        "run": 1,
+        "ok": true,
+        "total_s": 3.533,
+        "mode": "derived"
+      },
+      {
+        "model": "NanoGPT41",
+        "target": "native",
+        "run": 2,
+        "ok": true,
+        "total_s": 3.864,
+        "mode": "derived"
+      }
+    ],
+    "median_total_s": 3.702,
+    "mode": "derived"
+  },
+  "vllm": {
+    "runs": [
+      {
+        "model": "NanoGPT41",
+        "target": "vllm",
+        "run": 0,
+        "ok": true,
+        "total_s": 33.284,
+        "cap_s": 0.0,
+        "plan_s": 2.805,
+        "lower_s": 2.805,
+        "emit_s": 30.479,
+        "render_validate_s": 30.321
+      },
+      {
+        "model": "NanoGPT41",
+        "target": "vllm",
+        "run": 1,
+        "ok": true,
+        "total_s": 33.065,
+        "cap_s": 0.0,
+        "plan_s": 2.789,
+        "lower_s": 2.789,
+        "emit_s": 30.276,
+        "render_validate_s": 30.147
+      },
+      {
+        "model": "NanoGPT41",
+        "target": "vllm",
+        "run": 2,
+        "ok": true,
+        "total_s": 35.048,
+        "cap_s": 0.0,
+        "plan_s": 3.095,
+        "lower_s": 3.095,
+        "emit_s": 31.953,
+        "render_validate_s": 31.818
+      }
+    ],
+    "median_total_s": 33.284,
+    "median_lower_s": 2.805,
+    "median_emit_s": 30.479,
+    "median_cap_s": 0.0,
+    "median_plan_s": 2.805
+  }
+}

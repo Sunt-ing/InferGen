@@ -1,0 +1,167 @@
+{
+  "model_label": "Qwen3-8B",
+  "ckpt": "Qwen/Qwen3-8B",
+  "tp": 1,
+  "compile_model": true,
+  "gpu_memory_utilization": 0.9,
+  "kv_cache_memory_bytes": null,
+  "native_vllm": {
+    "mode": "native_vllm",
+    "ckpt": "Qwen/Qwen3-8B",
+    "tp": 1,
+    "load_s": 162.022,
+    "workloads": {
+      "sharegpt": {
+        "num_prompts": 256,
+        "max_out": 512,
+        "median_tok_s": 3376.1,
+        "round_tok_s": [
+          3398.1,
+          3376.1,
+          3365.48
+        ],
+        "round_wall_s": [
+          38.5663,
+          38.8175,
+          38.94
+        ],
+        "round_out_tokens": [
+          131052,
+          131052,
+          131052
+        ]
+      },
+      "humaneval": {
+        "num_prompts": 164,
+        "max_out": 256,
+        "median_tok_s": 4754.2,
+        "round_tok_s": [
+          4754.2,
+          4750.77,
+          4780.05
+        ],
+        "round_wall_s": [
+          8.8309,
+          8.8373,
+          8.7832
+        ],
+        "round_out_tokens": [
+          41984,
+          41984,
+          41984
+        ]
+      },
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 177.8,
+        "round_tok_s": [
+          178.08,
+          177.8,
+          177.78
+        ],
+        "round_wall_s": [
+          92.0011,
+          92.1493,
+          92.1579
+        ],
+        "round_out_tokens": [
+          16384,
+          16384,
+          16384
+        ]
+      }
+    }
+  },
+  "infergen_vllm": {
+    "mode": "infergen_vllm",
+    "ckpt": "Qwen/Qwen3-8B",
+    "tp": 1,
+    "load_s": 57.729,
+    "workloads": {
+      "sharegpt": {
+        "num_prompts": 256,
+        "max_out": 512,
+        "median_tok_s": 3364.42,
+        "round_tok_s": [
+          3377.99,
+          3364.42,
+          3351.15
+        ],
+        "round_wall_s": [
+          38.8018,
+          38.9583,
+          39.1125
+        ],
+        "round_out_tokens": [
+          131072,
+          131072,
+          131072
+        ]
+      },
+      "humaneval": {
+        "num_prompts": 164,
+        "max_out": 256,
+        "median_tok_s": 4745.65,
+        "round_tok_s": [
+          4750.13,
+          4745.65,
+          4745.39
+        ],
+        "round_wall_s": [
+          8.8385,
+          8.8468,
+          8.8473
+        ],
+        "round_out_tokens": [
+          41984,
+          41984,
+          41984
+        ]
+      },
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 177.79,
+        "round_tok_s": [
+          177.79,
+          177.8,
+          177.78
+        ],
+        "round_wall_s": [
+          92.1529,
+          92.1472,
+          92.1599
+        ],
+        "round_out_tokens": [
+          16384,
+          16384,
+          16384
+        ]
+      }
+    },
+    "emit_s": 13.298
+  },
+  "ratio_infergen_vs_native": {
+    "sharegpt": 0.9965,
+    "humaneval": 0.9982,
+    "govreport": 0.9999
+  },
+  "greedy_agreement": {
+    "sharegpt": {
+      "exact_seq_match": "41/256",
+      "first_token_match": "252/256",
+      "mean_prefix_match_ratio": 0.3078
+    },
+    "humaneval": {
+      "exact_seq_match": "74/164",
+      "first_token_match": "164/164",
+      "mean_prefix_match_ratio": 0.7
+    },
+    "govreport": {
+      "exact_seq_match": "34/64",
+      "first_token_match": "63/64",
+      "mean_prefix_match_ratio": 0.5896
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model_label": "Qwen3-8B",
+  "source_run": "rtx5090-bf16-recompute",
+  "recompute_torch_compile": {
+    "512": {
+      "median_latency_s": 49.121,
+      "throughput_tok_s": 20.85,
+      "round_latency_s": [48.355, 49.121, 49.419]
+    },
+    "2048": {
+      "median_latency_s": 191.164,
+      "throughput_tok_s": 5.36,
+      "round_latency_s": [191.249, 191.069, 191.164]
+    },
+    "8192": {
+      "median_latency_s": 1105.603,
+      "throughput_tok_s": 0.93,
+      "round_latency_s": [1105.603]
+    }
+  }
+}

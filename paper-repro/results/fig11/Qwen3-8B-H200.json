@@ -1,0 +1,75 @@
+{
+  "model_label": "Qwen3-8B-H200-8GiB",
+  "ckpt": "Qwen/Qwen3-8B",
+  "tp": 1,
+  "compile_model": true,
+  "gpu_memory_utilization": 0.9,
+  "kv_cache_memory_bytes": 8589934592,
+  "native_vllm": {
+    "mode": "native_vllm",
+    "ckpt": "Qwen/Qwen3-8B",
+    "tp": 1,
+    "load_s": 116.883,
+    "workloads": {
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 412.48,
+        "round_tok_s": [
+          412.83,
+          412.48,
+          412.41
+        ],
+        "round_wall_s": [
+          39.6872,
+          39.7203,
+          39.7271
+        ],
+        "round_out_tokens": [
+          16384,
+          16384,
+          16384
+        ]
+      }
+    }
+  },
+  "infergen_vllm": {
+    "mode": "infergen_vllm",
+    "ckpt": "Qwen/Qwen3-8B",
+    "tp": 1,
+    "load_s": 69.212,
+    "workloads": {
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 412.96,
+        "round_tok_s": [
+          413.48,
+          412.85,
+          412.96
+        ],
+        "round_wall_s": [
+          39.6247,
+          39.6852,
+          39.6745
+        ],
+        "round_out_tokens": [
+          16384,
+          16384,
+          16384
+        ]
+      }
+    },
+    "emit_s": 11.082
+  },
+  "ratio_infergen_vs_native": {
+    "govreport": 1.0012
+  },
+  "greedy_agreement": {
+    "govreport": {
+      "exact_seq_match": "64/64",
+      "first_token_match": "64/64",
+      "mean_prefix_match_ratio": 1.0
+    }
+  }
+}

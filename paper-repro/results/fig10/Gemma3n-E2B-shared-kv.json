@@ -1,0 +1,131 @@
+{
+  "ckpt": "unsloth/gemma-3n-E2B-it",
+  "budgets": {
+    "256MiB": {
+      "shared_kv": {
+        "label": "shared_kv",
+        "kv_mib": 256,
+        "num_gpu_blocks": 512,
+        "median_tok_s": 566.99,
+        "round_tok_s": [
+          567.23,
+          566.95,
+          566.99
+        ],
+        "round_wall_s": [
+          7.221,
+          7.225,
+          7.224
+        ],
+        "gpu_kv_cache_tokens": 6425,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 2.51
+      },
+      "independent_kv": {
+        "label": "independent_kv",
+        "kv_mib": 256,
+        "num_gpu_blocks": 341,
+        "median_tok_s": 357.21,
+        "round_tok_s": [
+          357.35,
+          357.21,
+          357.07
+        ],
+        "round_wall_s": [
+          11.462,
+          11.467,
+          11.471
+        ],
+        "gpu_kv_cache_tokens": 4279,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 1.67
+      },
+      "native_vllm": {
+        "label": "native_vllm",
+        "kv_mib": 256,
+        "num_gpu_blocks": 512,
+        "median_tok_s": 562.95,
+        "round_tok_s": [
+          563.2,
+          562.95,
+          562.87
+        ],
+        "round_wall_s": [
+          7.273,
+          7.276,
+          7.277
+        ],
+        "gpu_kv_cache_tokens": 6425,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 2.51
+      },
+      "shared_vs_indep_first_tok_match": "32/32",
+      "shared_vs_native_first_tok_match": "32/32"
+    },
+    "1024MiB": {
+      "shared_kv": {
+        "label": "shared_kv",
+        "kv_mib": 1024,
+        "num_gpu_blocks": 2048,
+        "median_tok_s": 1173.03,
+        "round_tok_s": [
+          1174.22,
+          1173.03,
+          1172.77
+        ],
+        "round_wall_s": [
+          3.488,
+          3.492,
+          3.493
+        ],
+        "gpu_kv_cache_tokens": 25700,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 10.04
+      },
+      "independent_kv": {
+        "label": "independent_kv",
+        "kv_mib": 1024,
+        "num_gpu_blocks": 1365,
+        "median_tok_s": 1208.77,
+        "round_tok_s": [
+          1209.8,
+          1208.77,
+          1208.35
+        ],
+        "round_wall_s": [
+          3.386,
+          3.389,
+          3.39
+        ],
+        "gpu_kv_cache_tokens": 17129,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 6.69
+      },
+      "native_vllm": {
+        "label": "native_vllm",
+        "kv_mib": 1024,
+        "num_gpu_blocks": 2048,
+        "median_tok_s": 1164.34,
+        "round_tok_s": [
+          1164.61,
+          1164.34,
+          1163.39
+        ],
+        "round_wall_s": [
+          3.517,
+          3.518,
+          3.521
+        ],
+        "gpu_kv_cache_tokens": 25700,
+        "max_concurrency_for_tokens": 2560,
+        "max_concurrency_x": 10.04
+      },
+      "shared_vs_indep_first_tok_match": "32/32",
+      "shared_vs_native_first_tok_match": "32/32"
+    }
+  },
+  "required_declared_fp32_agreement": false,
+  "total_attn_layers": 30,
+  "shared_kv_layers": 10,
+  "physical_kv_banks_shared": 20
+}

@@ -1,0 +1,21 @@
+{
+  "model_label": "LFM2-2.6B",
+  "source_run": "rtx5090-bf16-recompute",
+  "recompute_torch_compile": {
+    "512": {
+      "median_latency_s": 18.083,
+      "throughput_tok_s": 56.63,
+      "round_latency_s": [17.839, 18.083, 18.208]
+    },
+    "2048": {
+      "median_latency_s": 62.24,
+      "throughput_tok_s": 16.45,
+      "round_latency_s": [62.209, 62.614, 62.24]
+    },
+    "8192": {
+      "median_latency_s": 272.385,
+      "throughput_tok_s": 3.76,
+      "round_latency_s": [272.385]
+    }
+  }
+}

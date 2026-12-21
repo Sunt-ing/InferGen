@@ -1,0 +1,44 @@
+{
+  "model_label": "Qwen3-8B",
+  "ckpt": "Qwen/Qwen3-8B",
+  "fig8cd_kernel_ablation": {
+    "off_hf_dynamic_cache_eager": {
+      "bs1": {
+        "median_latency_s": 33.666,
+        "round_latency_s": [
+          33.561,
+          33.666,
+          33.738
+        ]
+      },
+      "bs16": {
+        "median_latency_s": 5.951,
+        "round_latency_s": [
+          5.948,
+          5.951,
+          5.953
+        ]
+      }
+    },
+    "on_infergen_vllm_eager": {
+      "bs1": {
+        "median_latency_s": 25.128,
+        "round_latency_s": [
+          25.11,
+          25.128,
+          25.143
+        ]
+      },
+      "bs16": {
+        "median_latency_s": 4.293,
+        "round_latency_s": [
+          4.3,
+          4.291,
+          4.293
+        ]
+      }
+    },
+    "speedup_bs1": 1.34,
+    "speedup_bs16": 1.39
+  }
+}

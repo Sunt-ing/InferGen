@@ -1,0 +1,33 @@
+{
+  "mode": "native_sglang",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "load_s": 50.479,
+  "workloads": {
+    "sharegpt": {
+      "median_tok_s": 11452.0,
+      "round_tok_s": [
+        7969.21,
+        11493.93,
+        11452.0
+      ],
+      "round_wall_s": [
+        14.869,
+        10.309,
+        10.347
+      ]
+    },
+    "govreport": {
+      "median_tok_s": 563.59,
+      "round_tok_s": [
+        565.37,
+        563.59,
+        562.37
+      ],
+      "round_wall_s": [
+        20.204,
+        20.268,
+        20.312
+      ]
+    }
+  }
+}

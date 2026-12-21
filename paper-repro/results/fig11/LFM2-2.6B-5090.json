@@ -1,0 +1,76 @@
+{
+  "model_label": "LFM2-2.6B-5090-8GiB",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "tp": 1,
+  "compile_model": true,
+  "gpu_memory_utilization": 0.9,
+  "kv_cache_memory_bytes": 8589934592,
+  "native_vllm": {
+    "mode": "native_vllm",
+    "ckpt": "LiquidAI/LFM2-2.6B",
+    "tp": 1,
+    "load_s": 10.129,
+    "workloads": {
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 572.67,
+        "round_tok_s": [
+          578.8,
+          572.67,
+          568.89
+        ],
+        "round_wall_s": [
+          19.411,
+          19.6186,
+          19.749
+        ],
+        "round_out_tokens": [
+          11235,
+          11235,
+          11235
+        ]
+      }
+    }
+  },
+  "infergen_vllm": {
+    "mode": "infergen_vllm",
+    "ckpt": "LiquidAI/LFM2-2.6B",
+    "tp": 1,
+    "load_s": 30.575,
+    "workloads": {
+      "govreport": {
+        "num_prompts": 64,
+        "max_out": 256,
+        "median_tok_s": 582.24,
+        "round_tok_s": [
+          582.75,
+          582.24,
+          576.38
+        ],
+        "round_wall_s": [
+          19.3289,
+          19.3459,
+          19.5427
+        ],
+        "round_out_tokens": [
+          11264,
+          11264,
+          11264
+        ]
+      }
+    },
+    "emit_s": 5.005,
+    "required_declared_fp32_agreement": false
+  },
+  "ratio_infergen_vs_native": {
+    "govreport": 1.0167
+  },
+  "greedy_agreement": {
+    "govreport": {
+      "exact_seq_match": "34/64",
+      "first_token_match": "64/64",
+      "mean_prefix_match_ratio": 0.6488
+    }
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "arch": "qwen3",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 7.450580596923828e-08,
+    "s": 3.73
+  },
+  {
+    "arch": "qwen3_moe",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "replay",
+    "rel_err": 8.940696716308594e-08,
+    "s": 2.78
+  },
+  {
+    "arch": "qwen3_5",
+    "archived_status": "replay",
+    "archived_mode": "replay",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 8.940696716308594e-08,
+    "s": 6.53
+  },
+  {
+    "arch": "zamba2",
+    "archived_status": "replay",
+    "archived_mode": "replay",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 1.1920928955078125e-07,
+    "s": 2.78
+  },
+  {
+    "arch": "lfm2",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 2.8312206268310547e-07,
+    "s": 0.51
+  },
+  {
+    "arch": "gemma3n_text",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 3.1851232051849365e-07,
+    "s": 2.37
+  },
+  {
+    "arch": "mamba2",
+    "archived_status": "replay",
+    "archived_mode": "replay",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 2.855437604638809e-07,
+    "s": 1.27
+  },
+  {
+    "arch": "doge",
+    "archived_status": "prefix-recompute",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 1.1920928955078125e-07,
+    "s": 3.81
+  },
+  {
+    "arch": "xlnet",
+    "archived_status": "not-causal",
+    "archived_mode": null,
+    "ok": true,
+    "current_mode": "replay",
+    "rel_err": 0.006471659988164902,
+    "s": 0.76
+  },
+  {
+    "arch": "xlm",
+    "archived_status": "not-causal",
+    "archived_mode": null,
+    "ok": true,
+    "current_mode": "replay",
+    "rel_err": 0.67207270860672,
+    "s": 1.74
+  },
+  {
+    "arch": "llama",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "derived",
+    "rel_err": 7.450580596923828e-08,
+    "s": 0.46
+  },
+  {
+    "arch": "mixtral",
+    "archived_status": "derived",
+    "archived_mode": "impl",
+    "ok": true,
+    "current_mode": "replay",
+    "rel_err": 7.450580596923828e-08,
+    "s": 2.58
+  }
+]

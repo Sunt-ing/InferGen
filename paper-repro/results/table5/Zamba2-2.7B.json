@@ -1,0 +1,81 @@
+{
+  "model": "Zamba2-2.7B",
+  "ckpt": "Zyphra/Zamba2-2.7B",
+  "rounds": 3,
+  "threads": 8,
+  "native": {
+    "runs": [
+      {
+        "model": "Zamba2-2.7B",
+        "target": "native",
+        "run": 0,
+        "ok": true,
+        "total_s": 6.428,
+        "mode": "derived"
+      },
+      {
+        "model": "Zamba2-2.7B",
+        "target": "native",
+        "run": 1,
+        "ok": true,
+        "total_s": 6.287,
+        "mode": "derived"
+      },
+      {
+        "model": "Zamba2-2.7B",
+        "target": "native",
+        "run": 2,
+        "ok": true,
+        "total_s": 6.241,
+        "mode": "derived"
+      }
+    ],
+    "median_total_s": 6.287,
+    "mode": "derived"
+  },
+  "vllm": {
+    "runs": [
+      {
+        "model": "Zamba2-2.7B",
+        "target": "vllm",
+        "run": 0,
+        "ok": true,
+        "total_s": 25.315,
+        "cap_s": 0.0,
+        "plan_s": 16.136,
+        "lower_s": 16.136,
+        "emit_s": 9.179,
+        "render_validate_s": 6.819
+      },
+      {
+        "model": "Zamba2-2.7B",
+        "target": "vllm",
+        "run": 1,
+        "ok": true,
+        "total_s": 30.44,
+        "cap_s": 0.0,
+        "plan_s": 19.854,
+        "lower_s": 19.854,
+        "emit_s": 10.586,
+        "render_validate_s": 7.445
+      },
+      {
+        "model": "Zamba2-2.7B",
+        "target": "vllm",
+        "run": 2,
+        "ok": true,
+        "total_s": 24.561,
+        "cap_s": 0.0,
+        "plan_s": 15.621,
+        "lower_s": 15.621,
+        "emit_s": 8.94,
+        "render_validate_s": 6.73
+      }
+    ],
+    "median_total_s": 25.315,
+    "median_lower_s": 16.136,
+    "median_emit_s": 9.179,
+    "median_cap_s": 0.0,
+    "median_plan_s": 16.136
+  }
+}

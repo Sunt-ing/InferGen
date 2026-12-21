@@ -1,0 +1,44 @@
+{
+  "model_label": "LFM2-2.6B",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "fig8cd_kernel_ablation": {
+    "off_hf_dynamic_cache_eager": {
+      "bs1": {
+        "median_latency_s": 14.151,
+        "round_latency_s": [
+          14.154,
+          14.151,
+          14.151
+        ]
+      },
+      "bs16": {
+        "median_latency_s": 2.076,
+        "round_latency_s": [
+          2.08,
+          2.076,
+          2.076
+        ]
+      }
+    },
+    "on_infergen_vllm_eager": {
+      "bs1": {
+        "median_latency_s": 10.2,
+        "round_latency_s": [
+          10.333,
+          10.2,
+          10.151
+        ]
+      },
+      "bs16": {
+        "median_latency_s": 1.547,
+        "round_latency_s": [
+          1.547,
+          1.705,
+          1.547
+        ]
+      }
+    },
+    "speedup_bs1": 1.39,
+    "speedup_bs16": 1.34
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "mode": "infergen_hf",
+  "ckpt": "Qwen/Qwen3-8B",
+  "load_s": 11.582,
+  "workloads": {
+    "sharegpt": {
+      "num_prompts": 32,
+      "median_tok_s": 65.91,
+      "round_tok_s": [
+        65.92,
+        65.89
+      ],
+      "round_wall_s": [
+        248.553,
+        248.659
+      ]
+    },
+    "govreport": {
+      "num_prompts": 16,
+      "median_tok_s": 47.31,
+      "round_tok_s": [
+        47.3,
+        47.32
+      ],
+      "round_wall_s": [
+        86.604,
+        86.563
+      ]
+    }
+  }
+}

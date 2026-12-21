@@ -22,6 +22,13 @@ Cargo.lock
 .scratch/
 .eval-data/
 
+# Paper reproduction downloaded datasets & local run outputs
+paper-repro/datasets/
+paper-repro/local-results/
+paper-repro/logs/
+paper-repro/**/*.log
+paper-repro/results/**/*-local.json
+
 # Test run outputs & generated fixtures (keep tests/hf-matrix.json tracked)
 tests/emitted/
 tests/mutation_entries/

@@ -1,0 +1,35 @@
+{
+  "mode": "native_hf",
+  "ckpt": "Qwen/Qwen3-8B",
+  "load_s": 6.83,
+  "workloads": {
+    "sharegpt": {
+      "num_prompts": 32,
+      "median_tok_s": 66.03,
+      "round_tok_s": [
+        66.05,
+        66.03,
+        66.0
+      ],
+      "round_wall_s": [
+        248.067,
+        248.118,
+        248.228
+      ]
+    },
+    "govreport": {
+      "num_prompts": 16,
+      "median_tok_s": 47.3,
+      "round_tok_s": [
+        47.31,
+        47.3,
+        47.3
+      ],
+      "round_wall_s": [
+        86.573,
+        86.592,
+        86.589
+      ]
+    }
+  }
+}

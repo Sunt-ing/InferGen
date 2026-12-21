@@ -1,0 +1,68 @@
+{
+  "model_label": "LFM2-2.6B",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "table1_and_fig8ab": {
+    "recompute_torch_compile": {},
+    "infergen_incremental_native": {
+      "512": {
+        "median_latency_s": 4.051,
+        "throughput_tok_s": 252.78,
+        "round_latency_s": [
+          4.051,
+          4.051,
+          4.053
+        ],
+        "speedup_over_recompute": null
+      },
+      "2048": {
+        "median_latency_s": 4.402,
+        "throughput_tok_s": 232.62,
+        "round_latency_s": [
+          4.402,
+          4.402,
+          4.404
+        ],
+        "speedup_over_recompute": null
+      },
+      "8192": {
+        "median_latency_s": 6.147,
+        "throughput_tok_s": 166.59,
+        "round_latency_s": [
+          6.368,
+          6.144,
+          6.147
+        ],
+        "speedup_over_recompute": null
+      }
+    },
+    "retention_by_length": {
+      "512": {
+        "recoverability": "length_bound",
+        "length_bound_count": 22,
+        "bounded_mib": 0.2578,
+        "unbounded_mib": 8.0312,
+        "total_auto_mib": 8.2891,
+        "full_history_bounded_mib": 132.0,
+        "total_full_mib": 140.0312
+      },
+      "2048": {
+        "recoverability": "length_bound",
+        "length_bound_count": 22,
+        "bounded_mib": 0.2578,
+        "unbounded_mib": 32.0312,
+        "total_auto_mib": 32.2891,
+        "full_history_bounded_mib": 528.0,
+        "total_full_mib": 560.0312
+      },
+      "8192": {
+        "recoverability": "length_bound",
+        "length_bound_count": 22,
+        "bounded_mib": 0.2578,
+        "unbounded_mib": 128.0312,
+        "total_auto_mib": 128.2891,
+        "full_history_bounded_mib": 2112.0,
+        "total_full_mib": 2240.0312
+      }
+    }
+  }
+}

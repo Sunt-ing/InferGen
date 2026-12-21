@@ -1,0 +1,31 @@
+{
+  "mode": "infergen_hf",
+  "ckpt": "LiquidAI/LFM2-2.6B",
+  "load_s": 7.028,
+  "workloads": {
+    "sharegpt": {
+      "num_prompts": 32,
+      "median_tok_s": 142.22,
+      "round_tok_s": [
+        142.31,
+        142.14
+      ],
+      "round_wall_s": [
+        106.936,
+        107.061
+      ]
+    },
+    "govreport": {
+      "num_prompts": 16,
+      "median_tok_s": 117.61,
+      "round_tok_s": [
+        117.6,
+        117.62
+      ],
+      "round_wall_s": [
+        27.389,
+        27.385
+      ]
+    }
+  }
+}

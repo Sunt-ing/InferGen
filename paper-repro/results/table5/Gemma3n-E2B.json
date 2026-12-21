@@ -1,0 +1,81 @@
+{
+  "model": "Gemma3n-E2B",
+  "ckpt": "unsloth/gemma-3n-E2B-it",
+  "rounds": 3,
+  "threads": 8,
+  "native": {
+    "runs": [
+      {
+        "model": "Gemma3n-E2B",
+        "target": "native",
+        "run": 0,
+        "ok": true,
+        "total_s": 25.934,
+        "mode": "derived"
+      },
+      {
+        "model": "Gemma3n-E2B",
+        "target": "native",
+        "run": 1,
+        "ok": true,
+        "total_s": 21.163,
+        "mode": "derived"
+      },
+      {
+        "model": "Gemma3n-E2B",
+        "target": "native",
+        "run": 2,
+        "ok": true,
+        "total_s": 26.104,
+        "mode": "derived"
+      }
+    ],
+    "median_total_s": 25.934,
+    "mode": "derived"
+  },
+  "vllm": {
+    "runs": [
+      {
+        "model": "Gemma3n-E2B",
+        "target": "vllm",
+        "run": 0,
+        "ok": true,
+        "total_s": 45.022,
+        "cap_s": 0.0,
+        "plan_s": 24.729,
+        "lower_s": 24.729,
+        "emit_s": 20.292,
+        "render_validate_s": 4.538
+      },
+      {
+        "model": "Gemma3n-E2B",
+        "target": "vllm",
+        "run": 1,
+        "ok": true,
+        "total_s": 30.133,
+        "cap_s": 0.0,
+        "plan_s": 16.793,
+        "lower_s": 16.793,
+        "emit_s": 13.34,
+        "render_validate_s": 2.696
+      },
+      {
+        "model": "Gemma3n-E2B",
+        "target": "vllm",
+        "run": 2,
+        "ok": true,
+        "total_s": 25.952,
+        "cap_s": 0.0,
+        "plan_s": 12.804,
+        "lower_s": 12.804,
+        "emit_s": 13.148,
+        "render_validate_s": 2.769
+      }
+    ],
+    "median_total_s": 30.133,
+    "median_lower_s": 16.793,
+    "median_emit_s": 13.34,
+    "median_cap_s": 0.0,
+    "median_plan_s": 16.793
+  }
+}

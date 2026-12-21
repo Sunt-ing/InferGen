@@ -1,0 +1,109 @@
+{
+  "model_label": "Ouro-1.4B",
+  "max_seq_len": 16384,
+  "synthesize_s": 35.758,
+  "mode": "derived",
+  "unrolled_attention_sites": 96,
+  "attempts": {
+    "default_auto_reserve_cg1": {
+      "_config": {
+        "use_cudagraph": true,
+        "max_slots": 9,
+        "use_paged": true,
+        "max_seq_len": 16384
+      },
+      "sharegpt": {
+        "median_tok_s": 530.83,
+        "round_tok_s": [
+          528.54,
+          533.12
+        ],
+        "round_wall_s": [
+          215.186,
+          213.335
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 633.94,
+        "round_tok_s": [
+          633.87,
+          634.01
+        ],
+        "round_wall_s": [
+          56.681,
+          56.668
+        ]
+      },
+      "govreport": {
+        "error": "OutOfMemoryError: CUDA out of memory (30.50 GiB / 31.36 GiB allocated by PyTorch)"
+      }
+    },
+    "gpu_memory_utilization_0.72_cg1": {
+      "_config": {
+        "use_cudagraph": true,
+        "max_slots": 8,
+        "use_paged": true,
+        "max_seq_len": 16384,
+        "gpu_memory_utilization": 0.72
+      },
+      "sharegpt": {
+        "median_tok_s": 490.55,
+        "round_tok_s": [
+          489.93,
+          491.16
+        ],
+        "round_wall_s": [
+          232.143,
+          231.561
+        ]
+      },
+      "humaneval": {
+        "median_tok_s": 571.64,
+        "round_tok_s": [
+          571.63,
+          571.66
+        ],
+        "round_wall_s": [
+          62.852,
+          62.849
+        ]
+      },
+      "govreport": {
+        "error": "OutOfMemoryError: CUDA out of memory (30.52 GiB / 31.36 GiB allocated by PyTorch)"
+      }
+    }
+  },
+  "best_native": {
+    "_config": {
+      "use_cudagraph": true,
+      "max_slots": 9,
+      "use_paged": true,
+      "max_seq_len": 16384
+    },
+    "sharegpt": {
+      "median_tok_s": 530.83,
+      "round_tok_s": [
+        528.54,
+        533.12
+      ],
+      "round_wall_s": [
+        215.186,
+        213.335
+      ]
+    },
+    "humaneval": {
+      "median_tok_s": 633.94,
+      "round_tok_s": [
+        633.87,
+        634.01
+      ],
+      "round_wall_s": [
+        56.681,
+        56.668
+      ]
+    },
+    "govreport": {
+      "error": "OutOfMemoryError: CUDA out of memory (30.50 GiB / 31.36 GiB allocated by PyTorch)"
+    }
+  }
+}

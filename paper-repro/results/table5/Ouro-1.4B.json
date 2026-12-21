@@ -1,0 +1,72 @@
+{
+  "model": "Ouro-1.4B",
+  "ckpt": "ByteDance/Ouro-1.4B",
+  "rounds": 3,
+  "threads": 8,
+  "native": {
+    "runs": [
+      {
+        "ok": false,
+        "error": "ValueError: No source binding contract for _SpecialForm"
+      },
+      {
+        "ok": false,
+        "error": "ValueError: No source binding contract for _SpecialForm"
+      },
+      {
+        "ok": false,
+        "error": "ValueError: No source binding contract for _SpecialForm"
+      }
+    ]
+  },
+  "vllm": {
+    "runs": [
+      {
+        "ok": true,
+        "total_s": 8.797,
+        "lower_s": 5.016,
+        "emit_s": 3.781,
+        "attention_sites": 96
+      },
+      {
+        "ok": true,
+        "total_s": 9.004,
+        "lower_s": 5.043,
+        "emit_s": 3.961,
+        "attention_sites": 96
+      },
+      {
+        "ok": true,
+        "total_s": 9.643,
+        "lower_s": 5.72,
+        "emit_s": 3.923,
+        "attention_sites": 96
+      }
+    ],
+    "median_total_s": 9.004,
+    "median_lower_s": 5.043,
+    "median_emit_s": 3.923,
+    "attention_sites": 96
+  },
+  "native_with_transformers_modules": {
+    "runs": [
+      {
+        "ok": true,
+        "total_s": 12.406,
+        "mode": "derived"
+      },
+      {
+        "ok": true,
+        "total_s": 12.672,
+        "mode": "derived"
+      },
+      {
+        "ok": true,
+        "total_s": 12.545,
+        "mode": "derived"
+      }
+    ],
+    "median_total_s": 12.545,
+    "mode": "derived"
+  }
+}

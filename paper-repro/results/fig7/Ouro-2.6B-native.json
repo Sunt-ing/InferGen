@@ -1,0 +1,31 @@
+{
+  "model_label": "Ouro-2.6B",
+  "max_seq_len": 10240,
+  "synthesize_s": 79.39,
+  "mode": "derived",
+  "unrolled_attention_sites": 192,
+  "attempts": {
+    "default_32x16384_cg1": {
+      "ok": false,
+      "error": "OutOfMemoryError: CUDA out of memory (30.67 GiB / 31.36 GiB allocated by PyTorch)"
+    },
+    "public_api_nocg_chunk512_probe": {
+      "ok": true,
+      "max_slots": 8,
+      "use_paged": true,
+      "note": "16-prompt x 16-tok probe passed"
+    },
+    "headroom_3GiB_cg1": {
+      "ok": false,
+      "max_slots": 6,
+      "use_paged": true,
+      "error": "OutOfMemoryError: CUDA out of memory on full ShareGPT (30.57 GiB / 31.36 GiB)"
+    },
+    "headroom_5GiB_cg0": {
+      "ok": false,
+      "max_slots": 1,
+      "use_paged": false,
+      "note": "Fell back to serial dense max_slots=1 because 192-site 1.5 MiB/tok KV exceeds paged threshold under 5 GiB headroom on 32 GiB RTX 5090; cancelled to avoid timeout."
+    }
+  }
+}
